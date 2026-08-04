@@ -1,0 +1,16 @@
+{
+  "name": "cart-recommendation-engine",
+  "version": "1.0.0",
+  "description": "Real-time localized cart recommendation engine (Q-commerce assessment)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed-redis.js",
+    "loadtest": "node loadtest/run.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "prom-client": "^15.1.3"
+  }
+}
